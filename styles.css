@@ -1,0 +1,33 @@
+/*CSS*/
+
+body {
+  font-family: sans-serif;
+}
+
+#container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+#btn {
+  padding: 15px 40px;
+  font-size:2em;
+  border-radius: 8px;
+  background-color: rgb(70, 199, 96);
+  border: none;
+}
+
+#btn:hover {
+  background-color: rgb(43, 195, 73);
+}
+
+#btn:active {
+  background-color: rgb(11, 199, 49);
+}
+
+#text {
+  font-size: 2em;
+}
